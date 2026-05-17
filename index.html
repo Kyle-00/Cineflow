@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for the CineFlow Creator Program">
+    <title>CineFlow Creator Registration</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Join the CineFlow Creator Program</h1>
+        <p>
+            Become part of a growing network of creators sharing amazing content worldwide.
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Promotional Section -->
+        <section id="promo">
+            <h2>Welcome Video</h2>
+
+            <!-- Video -->
+            <video controls width="600" poster="assets/videos/welcome .mp4">   
+             <source src="assets/videos/welcome .mp4" type="video/mp4">
+             <source src="assets/videos/welcome .webm" type="video/webm">
+
+                Your browser does not support the video tag.
+            </video>
+
+            <h3>Helpful Tips Audio</h3>
+
+            <!-- Audio -->
+            <audio controls>
+                <source src="assets/audio/freesound_community-076904_hello-can-i-help-you-38120.mp3" type="audio/mpeg">
+                <source src="assets/audio/freesound_community-076904_hello-can-i-help-you-38120.ogg" type="audio/ogg">
+
+                Your browser does not support the audio element.
+            </audio>
+
+        </section>
+
+        <!-- Registration Form -->
+        <section id="registration">
+
+            <h2>Creator Registration Form</h2>
+
+            <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+
+                <!-- Personal Information -->
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <!-- Full Name -->
+                    <div>
+                        <label for="fullname">Full Name:</label><br>
+
+                        <input 
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="e.g., Kyle Kinyua"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <!-- Username -->
+                    <div>
+                        <label for="username">Username:</label><br>
+
+                        <input 
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="e.g., Kyle_K"
+                            title="Username must contain only letters and numbers with no spaces."
+                            required>
+                    </div>
+
+                    <br>
+
+                    <!-- Email -->
+                    <div>
+                        <label for="email">Email Address:</label><br>
+
+                        <input 
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="e.g., kylek@example.com"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <!-- Password -->
+                    <div>
+                        <label for="password">Password:</label><br>
+
+                        <input 
+                            type="password"
+                            id="password"
+                            name="password"
+                            minlength="8"
+                            placeholder="Minimum 8 characters"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <!-- Date of Birth -->
+                    <div>
+                        <label for="dob">Date of Birth:</label><br>
+
+                        <input 
+                            type="date"
+                            id="dob"
+                            name="dob"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <!-- Profile Picture -->
+                    <div>
+                        <label for="profile-picture">Profile Picture:</label><br>
+
+                        <input 
+                            type="file"
+                            id="profile-picture"
+                            name="profile-picture"
+                            accept=".jpg, .png"
+                            required>
+                    </div>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Channel Details -->
+                <fieldset>
+
+                    <legend>Channel Details</legend>
+
+                    <!-- Upload Volume -->
+                    <div>
+                        <label for="upload-volume">
+                            Expected Weekly Upload Volume (0–10 videos):
+                        </label><br>
+
+                        <input 
+                            type="range"
+                            id="upload-volume"
+                            name="upload-volume"
+                            min="0"
+                            max="10"
+                            value="5">
+                    </div>
+
+                    <br>
+
+                    <!-- Content Genres -->
+                    <div>
+                        <p>Select Content Genres:</p>
+
+                        <input 
+                            type="checkbox"
+                            id="tech"
+                            name="genres"
+                            value="Tech"
+                            required>
+
+                        <label for="tech">Tech</label><br>
+
+                        <input 
+                            type="checkbox"
+                            id="lifestyle"
+                            name="genres"
+                            value="Lifestyle">
+
+                        <label for="lifestyle">Lifestyle</label><br>
+
+                        <input 
+                            type="checkbox"
+                            id="gaming"
+                            name="genres"
+                            value="Gaming">
+
+                        <label for="gaming">Gaming</label><br>
+
+                        <input 
+                            type="checkbox"
+                            id="education"
+                            name="genres"
+                            value="Education">
+
+                        <label for="education">Education</label>
+                    </div>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Form Actions -->
+                <div class="form-actions">
+
+                    <button type="submit">
+                        Register
+                    </button>
+
+                    <button type="reset">
+                        Clear Form
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
